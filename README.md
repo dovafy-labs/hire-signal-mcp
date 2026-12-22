@@ -3,6 +3,8 @@
 [![npm version](https://img.shields.io/npm/v/hire-signal-mcp.svg?color=1E3A5F)](https://www.npmjs.com/package/hire-signal-mcp)
 [![Live Portal](https://img.shields.io/badge/Live%20Index-hiresignal.dovafy.com-047857)](https://hiresignal.dovafy.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate.svg)](./LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dovafy-labs-hire-signal-mcp-b8317d90/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dovafy-labs-hire-signal-mcp-b8317d90)
+
 
 <a href="https://glama.ai/mcp/servers/dovafy-labs/hire-signal-mcp">
   <img width="380" height="200" src="https://glama.ai/mcp/servers/dovafy-labs/hire-signal-mcp/badges/card.svg" alt="HireSignal MCP server" />
