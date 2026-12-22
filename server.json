@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dovafy-labs/hire-signal-mcp",
+  "title": "HireSignal",
+  "description": "Live B2B hiring intent, backend tech stacks (229+ tools) & USD salaries from official ATS feeds.",
+  "version": "0.1.0",
+  "websiteUrl": "https://hiresignal.dovafy.com",
+  "repository": {
+    "url": "https://github.com/dovafy-labs/hire-signal-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hiresignal.dovafy.com/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Optional HireSignal API key (omit for free preview access)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
