@@ -4,6 +4,10 @@
 [![Live Portal](https://img.shields.io/badge/Live%20Index-hiresignal.dovafy.com-047857)](https://hiresignal.dovafy.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate.svg)](./LICENSE)
 
+<a href="https://glama.ai/mcp/servers/dovafy-labs/hire-signal-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/dovafy-labs/hire-signal-mcp/badges/card.svg" alt="HireSignal MCP server" />
+</a>
+
 Zero-dependency MCP stdio bridge for [HireSignal](https://hiresignal.dovafy.com): live B2B hiring intent, backend technology stacks (235+ tools), executive hiring windows, and disclosed USD salaries sourced strictly from official Greenhouse, Lever, and Ashby job boards.
 
 Works out of the box with **free preview access** (no API key required) and unlocks full results when `HIRESIGNAL_API_KEY` is provided.
