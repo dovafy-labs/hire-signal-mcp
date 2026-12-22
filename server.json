@@ -3,8 +3,15 @@
   "name": "io.github.dovafy-labs/hire-signal-mcp",
   "title": "HireSignal",
   "description": "Live B2B hiring intent, backend tech stacks (229+ tools) & USD salaries from official ATS feeds.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://hiresignal.dovafy.com",
+  "icons": [
+    {
+      "src": "https://hiresignal.dovafy.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/dovafy-labs/hire-signal-mcp",
     "source": "github"
