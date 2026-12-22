@@ -1,0 +1,42 @@
+{
+  "name": "hire-signal-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency MCP stdio bridge for HireSignal live B2B hiring intent, backend tech stacks, and disclosed USD salaries.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "hire-signal-mcp": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "b2b-sales",
+    "hiring-intent",
+    "tech-stack",
+    "clay",
+    "revops",
+    "salary-benchmarks",
+    "x402"
+  ],
+  "homepage": "https://hiresignal.dovafy.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dovafy-labs/hire-signal-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dovafy-labs/hire-signal-mcp/issues"
+  },
+  "author": "Dovafy Labs <support@dovafy.com>",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  }
+}
